@@ -8,8 +8,6 @@ export class ScrapperCron {
 
   @Cron('*/10 * * * * *') // every 10 seconds
   async handleCron() {
-    console.log('Running scraper...');
     await this.scraperService.scrapeAll();
   }
-
 }
